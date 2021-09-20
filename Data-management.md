@@ -34,3 +34,17 @@ This class enables easy management of big time series for use with MFTWDFA and O
 
 #### `model_setup`
 converts 1D time series to periodic matrix form
+
+
+
+
+## Read/write functions (for data and MFTWDFA results)
+
+#### `load_data`
+Load cleaned 1D time-series data from data file, into a variable in code environment
+
+#### `write_ff`
+Write fluctuation-function data to text file, to save MFTWDFA output for future use
+
+#### `read_ff`
+Read fluctuation-function data from text file, rather than running MFTWDFA again
