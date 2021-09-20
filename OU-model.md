@@ -1,7 +1,3 @@
-U model
-
----
-
 ## Ornstein-Uhlenbeck modeling
 
 These functions build a model of time series as Ornstein-Uhlenbeck processes, which is Brownian motion with a deterministic potential. The OU process is represented by a stochastic ODE:
