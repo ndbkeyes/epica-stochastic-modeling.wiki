@@ -1,30 +1,26 @@
-## MFTWDFA algorithm
+## Multi-fractal detrended fluctuation analysis (MFTWDFA) algorithm
 
-<u>what it does</u>: outputs a function whose slope tells you what color of noise characterizes a stochastic time series at different time scales
+MFTWDFA outputs a function whose slope tells you what color of noise characterizes a stochastic time series at different time scales.
 
-<u>how it does</u>: looks for self-similar noise behavior with different scaling factors (*multi-fractal*) by accounting for time correlation decay (*time-weighted*), forcing the time series to be stationary (*detrended*), and then looking at the way fluctuations around the mean behavior scale in time (*fluctuation analysis*)
+It works by looking for self-similar noise behavior across scales (*multi-fractal*) in a way that accounts for time correlation decay (*time-weighted*) and non-stationary (*detrended*), and then looking at the way fluctuations around the mean behavior scale in time (*fluctuation analysis*)
 
-<u>steps:</u>
-* [`interp`](#interp): interpolate data to make x-axis equally spaced
+<u>Algorithm steps:</u>
+* [`interp`](#interp): interpolate data to equal spacing in time
 * [`prof`](#prof): build cumulative profile of data to convert from noise-like to walk-like behavior
-* [`wfit`](#wfit): fit a weighted polynomial to find smoothed background behavior
+* [`wfit`](#wfit): fit a moving-window weighted polynomial to find smoothed background behavior
 * [`fluct`](#fluct): calculate fluctuation function whose scaling determines noise color
 
 
 
 ## Functions
 
-#### `interp`
-interpolates
-
-#### `prof`
+#### `profile`
 
 #### `wfit`
+Weighted 
 
-#### `fluct`
+#### `mftwdfa`
+Run all the steps of the MFTWDFA algorithm and output the fluctuation function
 
 #### `slope`
-analyze slopes of fluctuation function, output distinct Hurst exponents & timescale bounds
-
-
-
+Analyze slopes of fluctuation function, output distinct Hurst exponents & timescale bounds
