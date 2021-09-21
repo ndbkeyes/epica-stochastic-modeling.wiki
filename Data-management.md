@@ -20,7 +20,7 @@ This class enables easy management of big time series for use with MFTWDFA and O
 * `data_mat`: data in periodic matrix form (xarray)
 
 #### Modeling & interpolation
-* divs: dictionary containing the following constants (given and derived):
+* `divs`: dictionary containing the following constants (given and derived):
     * `L`: time range of original data
     * `Pn`: number of periods to divide the time range into
     * `Pq`: number of points within each period
@@ -34,7 +34,7 @@ This class enables easy management of big time series for use with MFTWDFA and O
 ### Methods
 
 #### `model_setup`
-converts 1D time series to periodic matrix form
+converts 1D time series to interpolated & periodic matrix form
 
 
 
