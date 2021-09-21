@@ -6,9 +6,9 @@ It works by looking for self-similar noise behavior across scales (*multi-fracta
 
 <u>Algorithm steps:</u>
 * interpolate data to equal spacing in time (part of [`model_setup`](Data-management#model_setup) in [`DataSet`](Data-management#dataset-class))
-* build cumulative profile of data to convert from noise-like to walk-like behavior ([`profile`](#profile) in MftwdfaAlg)
-* fit a moving-window weighted polynomial to find smoothed background behavior ([`wfit`](#wfit) in MftwdfaAlg)
-* calculate & output fluctuation function whose scaling determines noise color ([`mftwdfa`](#mftwdfa) in [`MftwdfaAlg`](#MftwdfaAlg-mixin-class)
+* build cumulative profile of data to convert from noise-like to walk-like behavior ([`profile`](#profile) in [`MftwdfaAlg`](#mftwdfaalg-mixin-class))
+* fit a moving-window weighted polynomial to find smoothed background behavior ([`wfit`](#wfit) in [`MftwdfaAlg`](#mftwdfaalg-mixin-class))
+* calculate & output fluctuation function whose scaling determines noise color ([`mftwdfa`](#mftwdfa) in [`MftwdfaAlg`](#mftwdfaalg-mixin-class))
 
 
 
