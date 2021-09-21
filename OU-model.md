@@ -23,7 +23,7 @@ Also, we can model multiple time series together as a multidimensional system by
 
 
 
-## Functions
+## OUModel mixin class
 
 #### `ou_params`
 compute OU model parameters from data
