@@ -1,4 +1,4 @@
-## Multi-fractal detrended fluctuation analysis (MFTWDFA) algorithm
+## Multi-fractal detrended fluctuation analysis
 
 MFTWDFA outputs a function whose slope tells you what color of noise characterizes a stochastic time series at different time scales.
 
