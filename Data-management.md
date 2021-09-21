@@ -14,18 +14,19 @@ This class enables easy management of big time series for use with MFTWDFA and O
 
 ### Properties
 
-#### Essentials
-* `nametag`: reference name of time series
-* `data_ts`: data in 1D series form
-* `data_mat`: data in periodic matrix form
+#### Data
+* `data_ts`: data in 1D series form (xarray)
+* `data_interp`: interpolated data in 1D series form (xarray)
+* `data_mat`: data in periodic matrix form (xarray)
 
 #### Modeling & interpolation
-* `L`:
-* `Pn`: number of periods to divide the time range into
-* `Pr`: number of sectors within each period
-* `Py`: period length in years = L / Pn
-* `Rn`: number of sectors total in the time range
-* `
+* divs: dictionary containing the following constants (given and derived):
+    * `L`: time range of original data
+    * `Pn`: number of periods to divide the time range into
+    * `Pq`: number of points within each period
+    * `Py`: period length in years
+    * `Qn`: number of sectors total in the time range
+    * `Qy`: time in years between interpolated points
 
 
 
