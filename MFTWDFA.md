@@ -5,7 +5,7 @@ MFTWDFA outputs a function whose slope tells you what color of noise characteriz
 It works by looking for self-similar noise behavior across scales (*multi-fractal*) in a way that accounts for time correlation decay (*time-weighted*) and non-stationary (*detrended*), and then looking at the way fluctuations around the mean behavior scale in time (*fluctuation analysis*)
 
 <u>Algorithm steps:</u>
-* interpolate data to equal spacing in time ([`model_setup`](#DataSet) in `DataSet`)
+* interpolate data to equal spacing in time ([`model_setup`](DataSet) in `DataSet`)
 * build cumulative profile of data to convert from noise-like to walk-like behavior ([`profile`](#profile) in MftwdfaAlg)
 * fit a moving-window weighted polynomial to find smoothed background behavior ([`wfit`](#wfit) in MftwdfaAlg)
 * [`fluct`](#fluct): calculate fluctuation function whose scaling determines noise color ([`mftwdfa`](#mftwdfa) in MftwdfaAlg)
